@@ -24,11 +24,11 @@ No scripts, no patches, no binaries. Config-include plugins; Klipper restarts on
 
 ## Build locally
 
-Needs Node.js 20+. Builds run through the shared `Bespok3d/b3-builder` tool:
+Needs Node.js 20+. Builds run through the shared `@bespok3d/builder` tool:
 
 ```sh
-npm install github:Bespok3d/b3-builder
-npx b3-builder build --source ./faulty-toolhead-1 --atom-repo Bespok3d/u1-faulty-toolhead
+npm install -g @bespok3d/builder
+b3-builder build --source ./faulty-toolhead-1 --atom-repo Bespok3d/u1-faulty-toolhead
 # -> dist/faulty-toolhead-1-<ver>.b3 + dist/faulty-toolhead-1.atom.json
 ```
 
